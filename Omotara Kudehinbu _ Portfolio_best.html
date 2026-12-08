@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Omotara Kudehinbu | Portfolio</title>
+<meta name="claude:search" content="Personal portfolio website of Omotara Kudehinbu, a UK security operations analyst with Microsoft identity and IT operations experience. Visitors can try a simulated phishing triage demo, browse projects, read a career timeline and download a CV. Looks like a clean developer portfolio with a neon violet and teal accent in dark mode.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F8FAFF;--surface:#FFFFFF;--ink:#0F172A;--muted:#475569;--line:#DDE3F0;--chip:#EEF0FF;
+  --accent:#3B3FE0;--accent-ink:#FFFFFF;--accent2:#7C3AED;--pop:#FFC93C;--neon:#7C3AED;--glow:rgba(124,58,237,.18);
+  --g1:#1D4ED8;--g2:#7C3AED;--star:#FF5FA2;
+  --display:"Bricolage Grotesque","Segoe UI",system-ui,sans-serif;--body:"IBM Plex Sans","Segoe UI",system-ui,sans-serif;
+  box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);
+}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0E0722;--surface:#1A0F3A;--ink:#F3EEFF;--muted:#B9ADD9;--line:#34265E;--chip:#241649;--accent:#2DF5D0;--accent-ink:#0E0722;--accent2:#FF5FA2;--neon:#2DF5D0;--glow:rgba(45,245,208,.28);--g1:#2DF5D0;--g2:#B07CFF;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#0E0722;--surface:#1A0F3A;--ink:#F3EEFF;--muted:#B9ADD9;--line:#34265E;--chip:#241649;--accent:#2DF5D0;--accent-ink:#0E0722;--accent2:#FF5FA2;--neon:#2DF5D0;--glow:rgba(45,245,208,.28);--g1:#2DF5D0;--g2:#B07CFF;color-scheme:dark}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 4.5rem);scroll-behavior:smooth}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1.0625rem/1.65 var(--body);overflow-x:hidden}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+.wrap{max-width:62rem;margin:0 auto;padding:0 1.25rem}
+a{color:var(--accent)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--pop);outline-offset:3px;border-radius:8px}
+header.nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;background:var(--bg);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:1rem;height:4rem}
+.brand{font:800 1.3rem var(--display);text-decoration:none;color:var(--g2);background:linear-gradient(90deg,var(--g1),var(--g2));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.links{display:flex;gap:1.5rem}
+.links a{color:var(--ink);text-decoration:none;font-weight:500;font-size:.95rem}
+.links a:hover{color:var(--accent)}
+.icons{display:flex;gap:.5rem}
+.ic{width:2.2rem;height:2.2rem;border-radius:50%;border:1.5px solid var(--line);display:grid;place-items:center;color:var(--ink);text-decoration:none;font:500 .75rem var(--body);background:transparent;cursor:pointer}
+.ic:hover{border-color:var(--accent);color:var(--accent)}
+.hero{position:relative;text-align:center;padding:5rem 0 3rem;overflow:hidden}
+.hero h1{font:800 clamp(2.4rem,7vw,5rem)/1.05 var(--display);margin:0 0 1rem;letter-spacing:-.02em}
+.hero h1 em{font-style:normal;display:block;color:var(--g2);background:linear-gradient(90deg,var(--g1),var(--g2));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.role{font-size:1.3rem;color:var(--muted);margin:0 0 .35rem}
+.tag2{color:var(--muted);margin:0 0 1.75rem}
+.cta{display:flex;gap:.75rem;justify-content:center;flex-wrap:wrap}
+.btn{display:inline-block;padding:.75rem 1.4rem;border-radius:10px;background:var(--accent);color:var(--accent-ink);text-decoration:none;font:500 1rem var(--body);border:1.5px solid var(--accent);cursor:pointer;transition:transform .15s}
+.btn.alt{background:var(--surface);color:var(--ink);border-color:var(--line)}
+.btn:hover{transform:translateY(-2px)}
+.fl{position:absolute;pointer-events:none;opacity:.5;animation:fl 6s ease-in-out infinite}
+.fl.a{left:9%;top:26%;color:var(--accent)}.fl.b{right:10%;top:60%;color:var(--accent2);animation-delay:-3s;font:600 1.6rem var(--display)}
+.fl.c{right:18%;top:14%;color:var(--star);animation-delay:-1.5s}.fl.d{left:16%;top:70%;color:var(--star);animation-delay:-4s}
+@keyframes fl{50%{transform:translateY(-12px)}}
+.panel{max-width:30rem;margin:2.5rem auto 0;text-align:left;background:var(--surface);border:2px solid var(--neon);border-radius:22px;padding:1.25rem;box-shadow:0 0 28px var(--glow)}
+.panel h2{font:600 .95rem var(--body);color:var(--muted);margin:0 0 .75rem}
+.mail{background:var(--chip);border-radius:10px;padding:.7rem .9rem;font-size:.92rem;margin-bottom:1rem}
+.mail b{display:block}
+.steps{list-style:none;margin:0 0 1rem;padding:0;display:grid;gap:.35rem}
+.steps li{display:flex;align-items:center;gap:.6rem;font-size:.95rem;color:var(--muted)}
+.steps li::before{content:"";width:.8rem;height:.8rem;border-radius:50%;border:2px solid var(--line);flex:none}
+.steps li.on{color:var(--ink)}.steps li.on::before{background:var(--accent);border-color:var(--accent)}
+.verdict{min-height:4.6rem;font-size:.95rem;margin:0 0 .9rem}
+.verdict strong{display:block;color:#D6336C;font-size:1.05rem}
+.fine{font-size:.8rem;color:var(--muted);margin:.7rem 0 0}
+section{padding:3.5rem 0}
+h2.sec{font:800 clamp(1.9rem,4vw,2.5rem) var(--display);margin:0 0 .5rem;letter-spacing:-.015em;text-align:center;color:var(--g2);background:linear-gradient(90deg,var(--g1),var(--g2));-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+.sub{text-align:center;color:var(--muted);margin:0 0 2.25rem}
+.about{display:grid;grid-template-columns:1fr 1fr;gap:2.5rem}
+.about p{margin:0 0 1rem}
+.creds{list-style:none;margin:0;padding:0}
+.creds li{display:flex;justify-content:space-between;gap:1rem;padding:.7rem 0;border-top:1px solid var(--line)}
+.creds span{color:var(--muted);white-space:nowrap}
+.key{display:flex;gap:1.25rem;justify-content:center;flex-wrap:wrap;font-size:.85rem;color:var(--muted);margin:-1rem 0 2rem}
+.key i,.node{display:inline-block;width:.8rem;height:.8rem;border-radius:50%;margin-right:.4rem}
+.k-w{background:var(--accent)}.k-e{background:var(--accent2)}.k-c{background:var(--pop)}
+.tl{list-style:none;margin:0;padding:0;position:relative}
+.tl::before{content:"";position:absolute;left:50%;top:0;bottom:0;width:2px;background:var(--line);transform:translateX(-1px)}
+.tl li{display:grid;grid-template-columns:1fr 3rem 1fr;align-items:start;margin-bottom:1.25rem}
+.tl .node{grid-column:2;grid-row:1;justify-self:center;margin:1.2rem 0 0;width:1.1rem;height:1.1rem;box-shadow:0 0 0 5px var(--bg)}
+.tl .card{grid-row:1;background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem;box-shadow:0 2px 14px var(--glow)}
+.tl li:nth-child(odd) .card{grid-column:1}.tl li:nth-child(even) .card{grid-column:3}
+.date{font-size:.8rem;font-weight:500;color:var(--accent)}
+.card h3{font:800 1.05rem/1.3 var(--display);margin:.15rem 0 .25rem}
+.card p{margin:0;font-size:.93rem;color:var(--muted)}
+.pick{display:flex;gap:.5rem;flex-wrap:wrap;justify-content:center;margin-bottom:1.5rem}
+.pick button{font:500 .95rem var(--body);padding:.4rem 1.1rem;border-radius:99px;border:1.5px solid var(--line);background:transparent;color:var(--ink);cursor:pointer}
+.pick button[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.projs{display:grid;grid-template-columns:repeat(2,1fr);gap:1.1rem}
+.proj{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:1.2rem;display:flex;flex-direction:column;gap:.5rem}
+.proj[hidden]{display:none}
+.proj h3{font:800 1.15rem/1.3 var(--display);margin:0}
+.proj p{margin:0;font-size:.95rem;color:var(--muted)}
+.tools{font-size:.85rem;color:var(--accent)}
+.tg{align-self:flex-start;margin-top:auto;font-size:.85rem;padding:.15rem .7rem;border-radius:99px;background:var(--chip);color:var(--muted);text-decoration:none}
+a.tg{background:var(--accent);color:var(--accent-ink)}
+.skills{display:grid;grid-template-columns:repeat(3,1fr);gap:1.75rem}
+.skills h3{font:800 1.05rem var(--display);margin:0 0 .6rem}
+.chips{display:flex;flex-wrap:wrap;gap:.4rem;list-style:none;margin:0;padding:0}
+.chips li{background:var(--chip);padding:.2rem .7rem;border-radius:99px;font-size:.92rem}
+.contact{text-align:center;border-top:1px solid var(--line)}
+.contact p{color:var(--muted);margin:0 auto 1.5rem;max-width:32rem}
+footer{color:var(--muted);font-size:.9rem;text-align:center;padding:0 0 2.5rem}
+.js .rv{opacity:0;transform:translateY(16px);transition:opacity .5s,transform .5s}
+.js .rv.in{opacity:1;transform:none}
+@media (max-width:760px){
+  .links{display:none}.about,.skills,.projs{grid-template-columns:1fr}
+  .tl::before{left:.55rem}
+  .tl li{grid-template-columns:1.6rem 1fr}
+  .tl .node{grid-column:1;justify-self:start}
+  .tl li:nth-child(odd) .card,.tl li:nth-child(even) .card{grid-column:2}
+  .fl{display:none}
+}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.fl{animation:none}.btn:hover{transform:none}.js .rv{opacity:1;transform:none;transition:none}}
+</style>
+</head>
+<body>
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top">omotara</a>
+    <nav class="links" aria-label="Sections"><a href="#about">About</a><a href="#journey">Journey</a><a href="#work">Projects</a><a href="#skills">Skills</a><a href="#contact">Contact</a></nav>
+    <div class="icons">
+      <a class="ic" href="https://github.com/DevTaraKuds" rel="noopener" aria-label="GitHub" title="GitHub">GH</a>
+      <a class="ic" href="https://www.linkedin.com/in/omotarakudehinbu" rel="noopener" aria-label="LinkedIn" title="LinkedIn">in</a>
+      <a class="ic" href="https://www.youtube.com/@techyandcyberaware" rel="noopener" aria-label="YouTube" title="YouTube">YT</a>
+      <button class="ic" type="button" id="theme" aria-label="Toggle light and dark theme" title="Toggle theme">◐</button>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <div class="hero">
+    <svg class="fl a" width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M12 2l8 3v6c0 5-3.5 9-8 11-4.5-2-8-6-8-11V5z"/></svg>
+    <span class="fl b" aria-hidden="true">&lt;/&gt;</span>
+    <svg class="fl c" width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0l2.4 9.6L24 12l-9.6 2.4L12 24l-2.4-9.6L0 12l9.6-2.4z"/></svg>
+    <svg class="fl d" width="16" height="16" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0l2.4 9.6L24 12l-9.6 2.4L12 24l-2.4-9.6L0 12l9.6-2.4z"/></svg>
+    <div class="wrap">
+      <h1>Hello, I’m <em>Omotara Kudehinbu</em></h1>
+      <p class="role">Security Operations Analyst &amp; Microsoft Identity Specialist</p>
+      <p class="tag2">I turn noisy alerts into clear decisions.</p>
+      <div class="cta">
+        <a class="btn" href="#contact">Get in touch ↓</a>
+        <button class="btn alt" type="button" data-cv>Download resume ↓</button>
+      </div>
+      <div class="panel">
+        <h2>Try my phishing triage workflow</h2>
+        <div class="mail"><b>Password expires today. Verify now</b>From: IT Helpdesk &lt;support@micr0soft-help.example&gt;</div>
+        <ol class="steps" id="steps"><li>Email reported</li><li>Extract sender and links</li><li>Enrich with threat intel</li><li>Verdict and priority</li><li>Analyst review</li></ol>
+        <div class="verdict" id="verdict" aria-live="polite"></div>
+        <button class="btn" type="button" id="run">Triage this email</button>
+        <p class="fine">Sample data. Illustrates the workflow, not a live system.</p>
+      </div>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <section id="about" class="rv">
+      <h2 class="sec">About me</h2>
+      <p class="sub">Six years in IT operations, now focused on security.</p>
+      <div class="about">
+        <div>
+          <p>Hi, I’m Omotara. I trained in applied physics and computer engineering, spent six years keeping people’s systems running across healthcare, education, software and marketing, then added an MSc in Applied Cybersecurity (Distinction) to move into security operations.</p>
+          <p>I like the moment an unusual alert meets a real system: working out what’s normal, what isn’t, and what to do next.</p>
+        </div>
+        <ul class="creds">
+          <li>MSc Applied Cybersecurity, Distinction<span>University of South Wales</span></li>
+          <li>CompTIA Security+<span>2026</span></li>
+          <li>SC-300 Identity and Access Administrator<span>2025</span></li>
+          <li>ISC2 Certified in Cybersecurity<span>2024</span></li>
+          <li>MS-102 Enterprise Administrator Expert<span>2022</span></li>
+          <li>AZ-900 Azure Fundamentals<span>2022</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="journey">
+      <h2 class="sec rv">My journey</h2>
+      <p class="sub rv">A chronological overview of my career and key milestones.</p>
+      <div class="key"><span><i class="k-w"></i>Work</span><span><i class="k-e"></i>Education</span><span><i class="k-c"></i>Certification</span></div>
+      <ol class="tl">
+        <li class="rv"><div class="card"><span class="date">2026</span><h3>CompTIA Security+</h3><p>Core security certification.</p></div><i class="node k-c"></i></li>
+        <li class="rv"><div class="card"><span class="date">Nov 2025 – Aug 2026 · Contract</span><h3>Security Operations Analyst, Amdari</h3><p>Built an AI-assisted phishing triage workflow and tuned Splunk and Sentinel detections for global clients.</p></div><i class="node k-w"></i></li>
+        <li class="rv"><div class="card"><span class="date">2025</span><h3>SC-300 Identity and Access Administrator</h3><p>Microsoft identity and access certification.</p></div><i class="node k-c"></i></li>
+        <li class="rv"><div class="card"><span class="date">Apr 2025 – Present · Volunteer</span><h3>Technical Support &amp; Hardware Engineer, Re-make Newport</h3><p>Support 200+ computing assets and manage Entra ID access.</p></div><i class="node k-w"></i></li>
+        <li class="rv"><div class="card"><span class="date">Nov 2024 – May 2025</span><h3>IT Support, Infrastructure &amp; Cybersecurity Coordinator, GrangerPR</h3><p>Administered a global Microsoft 365 tenant, hardened cloud identity and wrote KQL in Sentinel.</p></div><i class="node k-w"></i></li>
+        <li class="rv"><div class="card"><span class="date">2023 – 2024</span><h3>MSc Applied Cybersecurity (Distinction)</h3><p>University of South Wales. Thesis on the secure deployment of an AI robot in healthcare.</p></div><i class="node k-e"></i></li>
+        <li class="rv"><div class="card"><span class="date">Dec 2021 – Sep 2023</span><h3>IT Support Specialist, Sqsit Studios</h3><p>Led a network upgrade, administered Active Directory and trained teams on new tools.</p></div><i class="node k-w"></i></li>
+        <li class="rv"><div class="card"><span class="date">May 2019 – Dec 2021</span><h3>IT Support Officer, GDM Group</h3><p>Tier 1 to 3 support, Active Directory and a network upgrade for a large user base.</p></div><i class="node k-w"></i></li>
+        <li class="rv"><div class="card"><span class="date">2013 – 2017</span><h3>BSc Applied Physics</h3><p>University of Lagos, alongside an HND in Computer Engineering at Yaba College of Technology.</p></div><i class="node k-e"></i></li>
+      </ol>
+    </section>
+
+    <section id="work">
+      <h2 class="sec rv">Projects</h2>
+      <p class="sub rv">Filter by the kind of role you’re hiring for.</p>
+      <div class="pick" role="group" aria-label="Filter projects">
+        <button type="button" data-lane="all" aria-pressed="true">All</button>
+        <button type="button" data-lane="sec" aria-pressed="false">Security</button>
+        <button type="button" data-lane="id" aria-pressed="false">Identity and IT</button>
+      </div>
+      <div class="projs">
+        <article class="proj rv" data-lanes="sec"><h3>AI-assisted phishing triage</h3><p>An n8n workflow that analyses reported emails, enriches indicators and prioritises incidents, with a human making the final call.</p><span class="tools">n8n · VirusTotal · AlienVault OTX · Python</span><a class="tg" href="https://github.com/DevTaraKuds/AI_Automation_Demo" rel="noopener">View on GitHub</a></article>
+        <article class="proj rv" data-lanes="sec"><h3>KQL detection set</h3><p>Sentinel queries for risky sign-ins, privileged role changes and suspicious mailbox rules, each mapped to MITRE ATT&amp;CK.</p><span class="tools">Microsoft Sentinel · KQL · Defender</span><span class="tg">Write-up in progress</span></article>
+        <article class="proj rv" data-lanes="sec"><h3>Sentinel playbook</h3><p>A Logic Apps playbook that enriches an incident, notifies a Teams channel and escalates or closes it.</p><span class="tools">Microsoft Sentinel · Logic Apps · Teams</span><span class="tg">Write-up in progress</span></article>
+        <article class="proj rv" data-lanes="id"><h3>Joiner-mover-leaver automation</h3><p>Automated onboarding and offboarding with role-based access and least privilege, built to cut manual provisioning work.</p><span class="tools">Entra ID · Power Automate · AWS IAM</span><span class="tg">Write-up in progress</span></article>
+      </div>
+    </section>
+
+    <section id="skills" class="rv">
+      <h2 class="sec">Skills</h2>
+      <p class="sub">Tools I use day to day.</p>
+      <div class="skills">
+        <div><h3>Detection and response</h3><ul class="chips"><li>Microsoft Sentinel</li><li>Splunk</li><li>KQL</li><li>SPL</li><li>Defender</li><li>Wazuh</li><li>Alert triage</li><li>MITRE ATT&amp;CK</li><li>Wireshark</li><li>Nessus</li><li>Nmap</li></ul></div>
+        <div><h3>Automation</h3><ul class="chips"><li>n8n</li><li>Python</li><li>PowerShell</li><li>Bash</li><li>Ansible</li><li>Sentinel playbooks</li><li>Power Automate</li></ul></div>
+        <div><h3>Identity, cloud and IT</h3><ul class="chips"><li>Microsoft Entra ID</li><li>Active Directory</li><li>Microsoft 365</li><li>Intune</li><li>Purview</li><li>Azure</li><li>AWS</li><li>RBAC</li><li>Networking</li><li>ITIL</li></ul></div>
+      </div>
+    </section>
+  </div>
+
+  <section id="contact" class="contact">
+    <div class="wrap rv">
+      <h2 class="sec">Let’s talk</h2>
+      <p>I’m open to SOC Analyst, Cyber Security Analyst, IAM and IT Operations roles in the UK.</p>
+      <div class="cta">
+        <a class="btn" href="mailto:omotarakuds@gmail.com">Email me</a>
+        <button class="btn alt" type="button" data-cv>Download resume ↓</button>
+        <a class="btn alt" href="https://www.linkedin.com/in/omotarakudehinbu" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </section>
+</main>
+<footer>© 2026 Omotara Kudehinbu. Based in the United Kingdom.</footer>
+
+<script>
+(function(){
+  try{
+    document.documentElement.classList.add("js");
+    var els=[].slice.call(document.querySelectorAll(".rv"));
+    if("IntersectionObserver" in window){
+      var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.12});
+      els.forEach(function(el){io.observe(el)});
+    }else{els.forEach(function(el){el.classList.add("in")})}
+  }catch(e){document.documentElement.classList.remove("js")}
+
+  var CV="/_blob/86ec7f9c3fc420280fbe519340f4f531";
+  function fallback(){window.open(CV,"_blank","noopener");}
+  document.querySelectorAll("[data-cv]").forEach(function(b){
+    b.addEventListener("click",async function(){
+      try{
+        var d=(typeof claude!=="undefined")?await claude.use("downloads"):null;
+        if(!d){fallback();return;}
+        var blob=await (await fetch(CV)).blob();
+        await d.save({filename:"Omotara_Kudehinbu_CV.pdf",data:blob});
+      }catch(e){if(!e||e.code!=="declined"){fallback();}}
+    });
+  });
+
+  var root=document.documentElement;
+  document.getElementById("theme").addEventListener("click",function(){
+    var dark=root.getAttribute("data-theme")?root.getAttribute("data-theme")==="dark":window.matchMedia("(prefers-color-scheme: dark)").matches;
+    root.setAttribute("data-theme",dark?"light":"dark");
+  });
+
+  var steps=[].slice.call(document.querySelectorAll("#steps li")),v=document.getElementById("verdict"),run=document.getElementById("run"),busy=false;
+  var reduce=window.matchMedia&&window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  function verdict(){
+    v.textContent="";
+    var s=document.createElement("strong");s.textContent="Likely phishing. High priority.";
+    var p=document.createElement("span");p.textContent="Lookalike sender domain, urgent wording and a link to a newly seen domain. Queued for an analyst to confirm.";
+    v.appendChild(s);v.appendChild(p);
+  }
+  run.addEventListener("click",function(){
+    if(busy)return;busy=true;
+    steps.forEach(function(li){li.classList.remove("on")});v.textContent="";run.textContent="Triaging…";
+    steps.forEach(function(li,i){
+      setTimeout(function(){
+        li.classList.add("on");
+        if(i===3)verdict();
+        if(i===steps.length-1){busy=false;run.textContent="Run again"}
+      },reduce?0:i*650);
+    });
+  });
+
+  var btns=[].slice.call(document.querySelectorAll(".pick button")),projs=[].slice.call(document.querySelectorAll(".proj"));
+  btns.forEach(function(b){
+    b.addEventListener("click",function(){
+      var l=b.getAttribute("data-lane");
+      btns.forEach(function(x){x.setAttribute("aria-pressed",x===b?"true":"false")});
+      projs.forEach(function(p){p.hidden=!(l==="all"||p.getAttribute("data-lanes").indexOf(l)>-1)});
+    });
+  });
+})();
+</script>
+</body>
+</html>
