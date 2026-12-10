@@ -4,7 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Omotara Kudehinbu | Portfolio</title>
-<meta name="claude:search" content="Personal portfolio website of Omotara Kudehinbu, a UK security operations analyst with Microsoft identity and IT operations experience. Visitors can try a simulated phishing triage demo, browse projects, read a career timeline and download a CV. Looks like a clean developer portfolio with a neon violet and teal accent in dark mode.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=IBM+Plex+Sans:wght@400;500&display=swap" rel="stylesheet">
@@ -135,7 +134,7 @@ footer{color:var(--muted);font-size:.9rem;text-align:center;padding:0 0 2.5rem}
       <p class="tag2">I turn noisy alerts into clear decisions.</p>
       <div class="cta">
         <a class="btn" href="#contact">Get in touch ↓</a>
-        <button class="btn alt" type="button" data-cv>Download resume ↓</button>
+        <a class="btn alt" href="Omotara_Kudehinbu_CV.pdf" download>Download resume ↓</a>
       </div>
       <div class="panel">
         <h2>Try my phishing triage workflow</h2>
@@ -215,18 +214,10 @@ footer{color:var(--muted);font-size:.9rem;text-align:center;padding:0 0 2.5rem}
   <section id="contact" class="contact">
     <div class="wrap rv">
       <h2 class="sec">Let’s talk</h2>
-      <p>I’m open to SOC Analyst, Cyber Security Analyst, IAM and IT Operations roles.</p>
+      <p>I’m open to SOC Analyst, Cyber Security Analyst, IAM and IT Operations roles in the UK.</p>
       <div class="cta">
         <a class="btn" href="mailto:omotarakuds@gmail.com">Email me</a>
-        <button class="btn alt" type="button" data-cv>Download resume ↓</button>
-        <button class="btn alt" type="button" onclick="
-  var a = document.createElement('a');
-  a.href = 'https://github.com/DevTaraKuds/portfolio/blob/main/Omotara_Kudehinbu_CV_031226.pdf';
-  a.download = 'Omotara_Kudehinbu_CV_031226.pdf';
-  a.click();">Download resume ↓</button>
-        <button class="btn alt" type="button" onclick="window.open.('../Omotara_Kudehinbu_CV_031226.pdf')">Download resume ↓</button>
-        <button class="btn alt" type="button" onclick="window.location.href='../Omotara_Kudehinbu_CV_031226.pdf'>Download resume ↓</button>
-      
+        <a class="btn alt" href="Omotara_Kudehinbu_CV.pdf" download>Download resume ↓</a>
         <a class="btn alt" href="https://www.linkedin.com/in/omotarakudehinbu" rel="noopener">LinkedIn</a>
       </div>
     </div>
@@ -244,19 +235,6 @@ footer{color:var(--muted);font-size:.9rem;text-align:center;padding:0 0 2.5rem}
       els.forEach(function(el){io.observe(el)});
     }else{els.forEach(function(el){el.classList.add("in")})}
   }catch(e){document.documentElement.classList.remove("js")}
-
-  var CV="/https://github.com/DevTaraKuds/portfolio/blob/main/Omotara_Kudehinbu_CV_031226.pdf";
-  function fallback(){window.open(CV,"_blank","noopener");}
-  document.querySelectorAll("[data-cv]").forEach(function(b){
-    b.addEventListener("click",async function(){
-      try{
-        var d=(typeof claude!=="undefined")?await claude.use("downloads"):null;
-        if(!d){fallback();return;}
-        var blob=await (await fetch(CV)).blob();
-        await d.save({filename:"Omotara_Kudehinbu_CV_031226.pdf",data:blob});
-      }catch(e){if(!e||e.code!=="declined"){fallback();}}
-    });
-  });
 
   var root=document.documentElement;
   document.getElementById("theme").addEventListener("click",function(){
